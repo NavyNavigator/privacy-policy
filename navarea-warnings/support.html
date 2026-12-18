@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Support for MaritimeHub Maritime Warnings on Android and iOS: warnings, maps, routes, ECDIS exports, subscriptions and privacy.">
+  <meta name="theme-color" content="#091d31">
+  <meta name="color-scheme" content="dark">
+  <title>Maritime Warnings — Support</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg:#091d31; --panel:#102c42; --border:#2c465c; --text:#f0f6fb;
+      --muted:#bccddd; --accent:#75d4ed; --button:#52c7e4; --button-text:#082436;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+      font-size:16px; line-height:1.65;
+    }
+    *,*::before,*::after {box-sizing:border-box}
+    body {
+      margin:0; min-width:0; min-height:100vh; color:var(--text);
+      background:radial-gradient(ellipse at 88% 0%,#133a56 0%,var(--bg) 52%,#081a2b 100%);
+    }
+    a {color:var(--accent); text-underline-offset:3px; overflow-wrap:anywhere}
+    a:hover {color:#b3efff}
+    a:focus-visible, summary:focus-visible {outline:3px solid #f6d58a;outline-offset:4px;border-radius:4px}
+    .wrap {width:min(100% - 40px,880px);margin-inline:auto}
+    header {display:flex;align-items:center;gap:13px;padding-block:28px 26px;border-bottom:1px solid var(--border)}
+    .brand-mark {display:grid;place-items:center;flex:0 0 42px;height:42px;border:1px solid #55788b;border-radius:12px;background:#153a50;color:#98ddf0;font-weight:800;font-size:17px;letter-spacing:-1px}
+    .brand {font-weight:750;font-size:19px;line-height:1.3}
+    .brand small {display:block;font-size:12px;color:var(--muted);font-weight:600;letter-spacing:.08em;margin-top:3px;text-transform:uppercase}
+    main {padding-block:42px 28px}
+    h1,h2,h3 {line-height:1.24; margin:0; font-weight:740;letter-spacing:-.02em}
+    h1 {font-size:clamp(2.05rem,5vw,3.15rem);margin:0 0 13px}
+    h2 {font-size:1.3rem;margin-bottom:12px}
+    h3 {font-size:1.02rem;margin-bottom:7px}
+    p {margin:0 0 12px;color:var(--muted)}
+    p:last-child {margin-bottom:0}
+    .intro {max-width:690px;margin-bottom:34px}
+    .intro p {font-size:1.13rem}
+    .grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .panel {
+      padding:23px 24px;background:linear-gradient(135deg,#12334a,#10283e);
+      border:1px solid var(--border);border-radius:17px;margin-bottom:20px;min-width:0;
+    }
+    .grid .panel {margin:0}
+    .grid {margin-bottom:20px}
+    .button {
+      display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 17px;margin:5px 0 12px;
+      border-radius:10px;color:var(--button-text);background:var(--button);text-decoration:none;font-weight:750;
+    }
+    .button:hover {background:#9beafa;color:var(--button-text)}
+    .email {display:block;font-size:.98rem}
+    .small {font-size:.94rem}
+    .links {display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+    .links a {display:inline-flex;min-height:44px;align-items:center;padding:9px 13px;border:1px solid #365c74;border-radius:10px;background:#14394f;text-decoration:none;font-weight:650}
+    ul,ol {padding-left:1.3em;margin:8px 0 12px;color:var(--muted)}
+    li {margin-bottom:5px}
+    li:last-child {margin-bottom:0}
+    .faq {padding-block:5px}
+    details {border-top:1px solid var(--border);padding:12px 0}
+    details:first-of-type {border-top:0}
+    details:last-child {padding-bottom:0}
+    summary {cursor:pointer;font-weight:650;line-height:1.45;padding:4px 0;color:var(--text)}
+    details p {margin:8px 0 1px;padding-left:17px;font-size:.98rem}
+    .store-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:16px 0}
+    .store-grid>div {border:1px solid var(--border);border-radius:12px;padding:15px;background:#0e273c}
+    .store-grid a {display:block;margin-top:6px}
+    .notice {border-left:3px solid #dfbb74}
+    strong {color:var(--text);font-weight:680}
+    footer {border-top:1px solid var(--border);padding:22px 0 32px;color:var(--muted);font-size:.9rem}
+    footer .footlinks {display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:7px}
+    @media (max-width:620px) {
+      .wrap {width:calc(100% - 28px)}
+      header {padding-top:22px;padding-bottom:20px}
+      main {padding-top:29px}
+      .grid,.store-grid {grid-template-columns:1fr;gap:12px}
+      .panel {padding:18px 17px;border-radius:14px}
+      .intro {margin-bottom:24px}
+      .intro p {font-size:1rem}
+      .brand {font-size:17px}
+      .brand small {font-size:11px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header aria-label="Maritime Warnings">
+      <div class="brand-mark" aria-hidden="true">MW</div>
+      <div class="brand">Maritime Warnings<small>MaritimeHub</small></div>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <h1 id="page-title">How can we help?</h1>
+        <p>Support for MaritimeHub Maritime Warnings on Android and iOS: navigational warnings, maps, route analysis, ECDIS exports, technical issues and PRO access.</p>
+      </section>
+
+      <div class="grid">
+        <section class="panel" aria-labelledby="contact">
+          <h2 id="contact">Contact support</h2>
+          <p>For technical issues, feedback, purchase questions or privacy requests, contact the developer, Volodymyr Reida.</p>
+          <a class="button" href="mailto:reida3rdmate2016@gmail.com?subject=Maritime%20Warnings%20Support">Email support</a>
+          <a class="email" href="mailto:reida3rdmate2016@gmail.com">reida3rdmate2016@gmail.com</a>
+        </section>
+        <section class="panel" aria-labelledby="privacy">
+          <h2 id="privacy">Privacy &amp; app information</h2>
+          <p>Learn how the App handles location, imported routes, warning downloads, local files and subscription information.</p>
+          <p><a href="./">View Privacy Policy</a></p>
+          <p class="small">The policy applies to both Android and iOS. To request access to or deletion of information held by the developer, email support.</p>
+        </section>
+      </div>
+
+      <section class="panel" aria-labelledby="community">
+        <h2 id="community">Support &amp; community</h2>
+        <p>Connect with other seafarers and follow MaritimeHub. Email is the preferred channel for purchase issues, confidential questions and technical support.</p>
+        <div class="links">
+          <a href="https://t.me/MaritimeHubCommunity">Telegram</a>
+          <a href="https://www.facebook.com/groups/maritimehub/">Facebook</a>
+          <a href="https://www.instagram.com/reidavladimir/">Instagram</a>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="report">
+        <h2 id="report">Report a technical issue</h2>
+        <p>To help us investigate, please include:</p>
+        <ul>
+          <li>Device model and Android or iOS version.</li>
+          <li>App version and build number (shown in Info &amp; Support).</li>
+          <li>The feature involved, warning number and region if relevant.</li>
+          <li>A brief description, steps to reproduce the issue and any error message.</li>
+          <li>For route or ECDIS export issues, the file format or ECDIS system and software version.</li>
+          <li>An optional screenshot or copied billing support report, with sensitive data removed.</li>
+        </ul>
+        <p class="small">Do not send passwords, payment card details, confidential route files or vessel information you are not authorized to share.</p>
+      </section>
+
+      <section class="panel" aria-labelledby="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        <div class="faq">
+          <details open>
+            <summary>Can I use downloaded warnings offline?</summary>
+            <p>Yes. Previously downloaded warnings can be opened without an internet connection. Internet access is required to retrieve new or updated warnings. Always check the update status and verify current official Maritime Safety Information (MSI).</p>
+          </details>
+          <details>
+            <summary>What do the warning-region button colors mean?</summary>
+            <p>Blue indicates warnings have not been downloaded; green indicates the saved warnings meet the App's freshness criteria; maroon indicates saved warnings are out of date or their update status is unconfirmed. A green status is not a guarantee of complete official warning coverage.</p>
+          </details>
+          <details>
+            <summary>Why does “Where am I” need location permission?</summary>
+            <p>The optional function displays your device position on the map. Location coordinates are processed locally. If the position does not appear, check Location Services, the App's location permission and signal availability, then enable Where am I again.</p>
+          </details>
+          <details>
+            <summary>How does Route Warnings work?</summary>
+            <p>Import an RTZ file or enter waypoints manually, select the corridor and review the matched warnings. Route analysis takes place on your device. Warning data for the relevant NAVAREA regions may be downloaded when an internet connection is available. Review warnings requiring manual checks, incomplete coverage and update status. Automatic matching is not a substitute for independent review of official warnings.</p>
+          </details>
+          <details>
+            <summary>Which ECDIS user-chart formats are supported?</summary>
+            <p>Supported export formats include Furuno XML, MARIS EBD and Sperry Marine UPDATE. The available options depend on the App version and selected feature. Check compatibility with your ECDIS model and software, preview and verify every exported object, and follow your vessel's approved procedures. These exports are not official electronic navigational charts (ENCs).</p>
+          </details>
+          <details>
+            <summary>What does “CHECK LAT/LON” mean?</summary>
+            <p>The source warning contains coordinates that could not be interpreted safely for automatic drawing. Read the complete warning text and verify its position or area limits against the original official warning.</p>
+          </details>
+          <details>
+            <summary>What if a warning is missing, outdated or incorrect?</summary>
+            <p>Consult the relevant official maritime safety information service, verify the warning independently and report the issue to support with the region, warning number and update status. The App is not an official warning distribution service.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="pro">
+        <h2 id="pro">PRO access &amp; subscriptions</h2>
+        <p>Paid features, where offered, are provided through Google Play on Android or the Apple App Store on iOS. Current subscription options, pricing, available trials and renewal terms are displayed by the corresponding store and the App.</p>
+        <h3>Restore or check access</h3>
+        <p>Connect to the internet and make sure you are signed in to the same store account used for the purchase. Open the App to allow it to check your access; if a Restore Purchases option is available, use it. If PRO is still unavailable, contact support before buying again.</p>
+        <div class="store-grid">
+          <div>
+            <h3>Android</h3>
+            <p class="small">Open Google Play, tap your profile, then select Payments &amp; subscriptions and Subscriptions.</p>
+            <a href="https://play.google.com/store/account/subscriptions">Manage Google Play subscriptions</a>
+            <a href="https://support.google.com/googleplay/answer/15574897?hl=en">Google Play refund help</a>
+          </div>
+          <div>
+            <h3>iPhone &amp; iPad</h3>
+            <p class="small">For App Store subscriptions, open Settings, select your Apple Account, then select Subscriptions.</p>
+            <a href="https://apps.apple.com/account/subscriptions">Manage Apple subscriptions</a>
+            <a href="https://reportaproblem.apple.com/">Apple refund requests</a>
+          </div>
+        </div>
+        <p><strong>Uninstalling the App does not cancel a subscription.</strong> Manage cancellation through the store where you subscribed. Refund eligibility depends on the store's policies and applicable law.</p>
+      </section>
+
+      <section class="panel notice" aria-labelledby="safety">
+        <h2 id="safety">Maritime safety notice</h2>
+        <p>MaritimeHub Maritime Warnings is an informational and passage-planning aid, not an official maritime warning service or a replacement for approved navigation equipment, nautical publications, NAVTEX, SafetyNET, ECDIS procedures or mandatory bridge procedures.</p>
+        <p>Always verify warning coverage, freshness, positions and exported objects against official and approved navigational sources. Do not rely solely on the App for navigational decisions.</p>
+        <p><a href="https://play.google.com/store/apps/details?id=com.navynavigator.maritimewarnings">Maritime Warnings on Google Play</a></p>
+      </section>
+    </main>
+    <footer>
+      <div>© 2026 Volodymyr Reida. All rights reserved.</div>
+      <div class="footlinks">
+        <a href="./">Privacy Policy</a>
+        <a href="mailto:reida3rdmate2016@gmail.com?subject=Maritime%20Warnings%20Support">Contact</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
